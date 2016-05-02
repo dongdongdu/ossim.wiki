@@ -43,6 +43,8 @@ OSSIM自带的ossim.po文件里的翻译为繁体，我已经将其用word转换
 
 ossim.po 文件下载地址： https://github.com/dongdongdu/ossim/blob/gh-pages/images/ossim-localization/ossim.po
 
+打开 https://github.com/dongdongdu/ossim/tree/gh-pages/images/ossim-localization ，选中 ossim.po， 另存为，来保存到本地
+
 
 Windows系统下：
 * 添加Putty目录C:\Program Files (x86)\PuTTY至系统变量path下，这样在windows任意目录下可运行pscp命令
