@@ -1,3 +1,4 @@
+
 # OSSIM 菜单汉化教程
 
 ###更新日期2016年5月2日
@@ -22,18 +23,18 @@
 * 运行命令：`dpkg-reconfigure locales`
 * 弹出下面菜单
 
-![](img/ossim-1.png)
+![](https://raw.githubusercontent.com/dongdongdu/ossim/gh-pages/images/ossim-localization/ossim-1.png)
 
 * 按键盘PageUp或PageDown来上下翻页，寻找到en\_US 及 zh\_开头的locale，使用space空格键来选中相应的locale，如下图我分别选中了 en\_US 开头的几个locale及 zh\_开头的几个locale
 
-![](img/ossim-2.png)
+![](https://raw.githubusercontent.com/dongdongdu/ossim/gh-pages/images/ossim-localization/ossim-2.png)
 
-![](img/ossim-3.png)
+![](https://raw.githubusercontent.com/dongdongdu/ossim/gh-pages/images/ossim-localization/ossim-3.png)
 
 * 按tab键，选中ok，Enter回车
 * 接下来选择default locale， 我这里选择 en\_US.UTF-8，tab后选中ok，Enter回车 
 
-![](img/ossim-4.png)
+![](https://raw.githubusercontent.com/dongdongdu/ossim/gh-pages/images/ossim-localization/ossim-4.png)
 
 * 至此，系统会生成相应支持的locale
 
@@ -46,7 +47,7 @@ Windows系统下：
 
 <font color=red>注意下，这里我提供的po文件里仍然保持UTF-8编码，即第17行，仍保持charset=UTF-8网上教程说修改为gb2312等，无需这么做，保持为UTF-8即可。</font>
 
-![](img/ossim-5.png)
+![](https://raw.githubusercontent.com/dongdongdu/ossim/gh-pages/images/ossim-localization/ossim-5.png)
 
 
 ##  生成汉化文件
@@ -69,14 +70,14 @@ Windows系统下：
 * `vi  locale.inc`    打开locale.inc 这个文件
 * 在文件底部，第116行添加一行代码`bind_textdomain_codeset($domain,”utf-8”)`; 如下图所示：
 
-![](img/ossim-6.png)
+![](https://raw.githubusercontent.com/dongdongdu/ossim/gh-pages/images/ossim-localization/ossim-6.png)
 
 ##  让apach支持utf-8编码
 * `cd /etc/apach2/conf-available`
 * `vi charset.conf`
 * 添加  `AddDefaultCharset UTF-8` ，或者移除前面的# ，去掉注释。如下图所示。
 
-![](img/ossim-7.png)
+![](https://raw.githubusercontent.com/dongdongdu/ossim/gh-pages/images/ossim-localization/ossim-7.png)
 
 * 然后运行`/etc/init.d/apache2 restart`来重启apache服务器
 
@@ -84,17 +85,17 @@ Windows系统下：
 * 登陆ossim UI控制台，通常为 https://YourOSSIMIP/ossim/session/login.php
 * 在 Configuration --> Administration --> Users下选择Chinese Simplifed 
 
-![](img/ossim-8.png)
+![](https://raw.githubusercontent.com/dongdongdu/ossim/gh-pages/images/ossim-localization/ossim-8.png)
 
 * 修改浏览器的编码为 UTF-8 编码，Chrome浏览器选择编码方法为 Settings --> More Tools --> Encoding --> UTF-8
 
-![](img/ossim-9.png)
+![](https://raw.githubusercontent.com/dongdongdu/ossim/gh-pages/images/ossim-localization/ossim-9.png)
 
 至此，大功告成！！！！
 
 对于USM试用版来说，这个选择菜单只有Spanish和English，可以修改文件`/usr/share/ossim/include/languages.inc`文件来添加简体中文支持，如下图：
 
-![](img/ossim-10.png)
+![](https://raw.githubusercontent.com/dongdongdu/ossim/gh-pages/images/ossim-localization/ossim-10.png)
 
 
 ##  补充翻译字符串
@@ -102,7 +103,7 @@ Windows系统下：
 - `msgid  “English Strings”`
 - `msgstr “你翻译的字符串”`
 
-![](img/ossim-11.png)
+![](https://raw.githubusercontent.com/dongdongdu/ossim/gh-pages/images/ossim-localization/ossim-11.png)
 
 添加好后，重新执行步骤3，步骤4，并重启apache服务器即可。
 
