@@ -41,9 +41,7 @@
 ##  上传ossim.po文件至OSSIM Server
 OSSIM自带的ossim.po文件里的翻译为繁体，我已经将其用word转换为简体，请大家自行上传至OSSIM Server，我这里使用了 Putty自带的pscp工具，Mac或Linux可使用scp工具。
 
-ossim.po 文件下载地址： https://github.com/dongdongdu/ossim/blob/gh-pages/images/ossim-localization/ossim.po
-
-打开 https://github.com/dongdongdu/ossim/tree/gh-pages/images/ossim-localization ，选中 ossim.po， 另存为，来保存到本地
+ossim.po 文件下载地址： https://raw.githubusercontent.com/dongdongdu/ossim/gh-pages/images/ossim-localization/ossim.zip
 
 
 Windows系统下：
